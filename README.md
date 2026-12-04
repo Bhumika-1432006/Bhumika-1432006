@@ -147,7 +147,7 @@ A modern AI companion that provides real-time intelligent responses. This projec
 | Project | ⭐ | Merged | Highlights |
 |---|---|---|---|
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged) | 72k | 6 | Regression tests for percent-encoding to prevent `UnicodeEncodeError` on non-Latin topics ([#1234](https://github.com/mvanhorn/last30days-skill/pull/1234)) |
-| [OpenSRE](https://github.com/Tracer-Cloud/opensre/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged) | 14k | 2 | Slack webhooks, Datadog metrics and Grafana alert correlation in the AI SRE agent ([#4983](https://github.com/Tracer-Cloud/opensre/pull/4983)) |
+| [OpenSRE](https://github.com/Tracer-Cloud/opensre/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged) | 14k | 2 | Guide to how the app starts up ([#4983](https://github.com/Tracer-Cloud/opensre/pull/4983)), and a fix retiring a broken slash command ([#6767](https://github.com/Tracer-Cloud/opensre/pull/6767)) |
 | [cloudflare-docs](https://github.com/cloudflare/cloudflare-docs/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged) | 5.5k | 1 | Docs fix |
 | [cli-printing-press](https://github.com/mvanhorn/cli-printing-press/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged) | 5k | 4 | Fixed concurrent `os.Stderr` race conditions ([#4947](https://github.com/mvanhorn/cli-printing-press/pull/4947)) |
 | [future-agi](https://github.com/future-agi/future-agi/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged) | 2.3k | 1 | Bug fix |
