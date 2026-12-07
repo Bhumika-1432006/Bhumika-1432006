@@ -191,7 +191,7 @@
     <rect class="c0" x="395" y="95" width="11" height="11" rx="2"/>
     <rect class="c0" x="395" y="110" width="11" height="11" rx="2"/>
     <rect class="c1" x="395" y="125" width="11" height="11" rx="2"/>
-    <rect class="c4" x="410" y="35" width="11" height="11" rx="2"/>
+    <rect class="c3" x="410" y="35" width="11" height="11" rx="2"/>
     <rect class="c0" x="410" y="50" width="11" height="11" rx="2"/>
     <rect class="c0" x="410" y="65" width="11" height="11" rx="2"/>
     <rect class="c0" x="410" y="80" width="11" height="11" rx="2"/>
@@ -272,7 +272,7 @@
     <rect class="c1" x="575" y="50" width="11" height="11" rx="2"/>
     <rect class="c0" x="575" y="65" width="11" height="11" rx="2"/>
     <rect class="c3" x="575" y="80" width="11" height="11" rx="2"/>
-    <rect class="c2" x="575" y="95" width="11" height="11" rx="2"/>
+    <rect class="c1" x="575" y="95" width="11" height="11" rx="2"/>
     <rect class="c2" x="575" y="110" width="11" height="11" rx="2"/>
     <rect class="c0" x="575" y="125" width="11" height="11" rx="2"/>
     <rect class="c1" x="590" y="35" width="11" height="11" rx="2"/>
@@ -289,18 +289,18 @@
     <rect class="c1" x="605" y="95" width="11" height="11" rx="2"/>
     <rect class="c0" x="605" y="110" width="11" height="11" rx="2"/>
     <rect class="c0" x="605" y="125" width="11" height="11" rx="2"/>
-    <rect class="c2" x="620" y="35" width="11" height="11" rx="2"/>
-    <rect class="c3" x="620" y="50" width="11" height="11" rx="2"/>
-    <rect class="c1" x="620" y="65" width="11" height="11" rx="2"/>
+    <rect class="c1" x="620" y="35" width="11" height="11" rx="2"/>
+    <rect class="c4" x="620" y="50" width="11" height="11" rx="2"/>
+    <rect class="c2" x="620" y="65" width="11" height="11" rx="2"/>
     <rect class="c1" x="620" y="80" width="11" height="11" rx="2"/>
     <rect class="c1" x="620" y="95" width="11" height="11" rx="2"/>
     <rect class="c1" x="620" y="110" width="11" height="11" rx="2"/>
-    <rect class="c1" x="620" y="125" width="11" height="11" rx="2"/>
+    <rect class="c2" x="620" y="125" width="11" height="11" rx="2"/>
     <rect class="c1" x="635" y="35" width="11" height="11" rx="2"/>
-    <rect class="c2" x="635" y="50" width="11" height="11" rx="2"/>
+    <rect class="c3" x="635" y="50" width="11" height="11" rx="2"/>
     <rect class="c2" x="635" y="65" width="11" height="11" rx="2"/>
     <rect class="c2" x="635" y="80" width="11" height="11" rx="2"/>
-    <rect class="c2" x="635" y="95" width="11" height="11" rx="2"/>
+    <rect class="c3" x="635" y="95" width="11" height="11" rx="2"/>
     <rect class="c1" x="635" y="110" width="11" height="11" rx="2"/>
     <rect class="c1" x="635" y="125" width="11" height="11" rx="2"/>
     <rect class="c1" x="650" y="35" width="11" height="11" rx="2"/>
@@ -316,7 +316,7 @@
     <rect class="c2" x="665" y="80" width="11" height="11" rx="2"/>
     <rect class="c2" x="665" y="95" width="11" height="11" rx="2"/>
     <rect class="c1" x="665" y="110" width="11" height="11" rx="2"/>
-    <rect class="c2" x="665" y="125" width="11" height="11" rx="2"/>
+    <rect class="c1" x="665" y="125" width="11" height="11" rx="2"/>
     <rect class="c1" x="680" y="35" width="11" height="11" rx="2"/>
     <rect class="c1" x="680" y="50" width="11" height="11" rx="2"/>
     <rect class="c1" x="680" y="65" width="11" height="11" rx="2"/>
@@ -364,7 +364,7 @@
     <rect class="c1" x="770" y="65" width="11" height="11" rx="2"/>
     <rect class="c4" x="770" y="80" width="11" height="11" rx="2"/>
     <rect class="c4" x="770" y="95" width="11" height="11" rx="2"/>
-    <rect class="c4" x="770" y="110" width="11" height="11" rx="2"/>
+    <rect class="c3" x="770" y="110" width="11" height="11" rx="2"/>
     <rect class="c1" x="770" y="125" width="11" height="11" rx="2"/>
     <rect class="c0" x="785" y="35" width="11" height="11" rx="2"/>
     <rect class="c1" x="785" y="50" width="11" height="11" rx="2"/>
@@ -373,7 +373,8 @@
     <rect class="c1" x="785" y="95" width="11" height="11" rx="2"/>
     <rect class="c3" x="785" y="110" width="11" height="11" rx="2"/>
     <rect class="c1" x="785" y="125" width="11" height="11" rx="2"/>
-    <rect class="c0" x="800" y="35" width="11" height="11" rx="2"/>
+    <rect class="c1" x="800" y="35" width="11" height="11" rx="2"/>
+    <rect class="c0" x="800" y="50" width="11" height="11" rx="2"/>
   </g>
   <rect width="11" height="11" rx="3" fill="#472680"><animateMotion dur="11.88s" begin="-0.11s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
   <rect width="11" height="11" rx="3" fill="#5a32a3"><animateMotion dur="11.88s" begin="-0.22s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
