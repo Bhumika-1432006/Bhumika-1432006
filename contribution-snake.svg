@@ -6,7 +6,7 @@
     .c3 { fill: #0f6d31; }
     .c4 { fill: #00c647; }
   </style>
-  <defs><path id="snake-path" d="M -130 110 L -115 110 L -100 110 L -85 110 L -70 110 L -55 110 L -40 110 L -25 110 L -10 110 L 5 110 L 20 110 L 35 110 L 35 95 L 50 95 L 65 95 L 80 95 L 80 80 L 80 65 L 80 50 L 95 50 L 110 50 L 125 50 L 125 35 L 140 35 L 155 35 L 170 35 L 185 35 L 185 50 L 185 65 L 170 65 L 170 80 L 185 80 L 185 95 L 170 95 L 170 110 L 170 125 L 170 140 L 185 140 L 200 140 L 200 125 L 215 125 L 230 125 L 245 125 L 260 125 L 275 125 L 290 125 L 305 125 L 320 125 L 320 110 L 335 110 L 350 110 L 365 110 L 380 110 L 380 125 L 365 125 L 365 140 L 380 140 L 395 140 L 395 125 L 395 110 L 410 110 L 425 110 L 425 95 L 425 80 L 425 65 L 440 65 L 440 50 L 440 35 L 455 35 L 470 35 L 485 35 L 485 50 L 500 50 L 500 35 L 500 20 L 515 20 L 530 20 L 545 20 L 560 20 L 575 20 L 590 20 L 605 20 L 620 20 L 635 20 L 650 20 L 665 20 L 680 20 L 680 35 L 695 35 L 695 50 L 680 50 L 680 65 L 680 80 L 680 95 L 680 110 L 680 125 L 680 140 L 695 140 L 710 140 L 725 140 L 740 140 L 755 140 L 770 140 L 785 140 L 800 140 L 815 140 L 830 140 L 845 140 L 860 140 L 875 140 L 890 140 L 905 140 L 920 140 L 935 140 L 950 140"/></defs>
+  <defs><path id="snake-path" d="M -130 110 L -115 110 L -100 110 L -85 110 L -70 110 L -55 110 L -40 110 L -25 110 L -10 110 L 5 110 L 20 110 L 35 110 L 35 95 L 50 95 L 65 95 L 80 95 L 80 80 L 80 65 L 80 50 L 95 50 L 110 50 L 125 50 L 125 35 L 140 35 L 155 35 L 170 35 L 185 35 L 185 50 L 185 65 L 170 65 L 170 80 L 185 80 L 185 95 L 170 95 L 170 110 L 170 125 L 170 140 L 185 140 L 200 140 L 200 125 L 215 125 L 230 125 L 245 125 L 260 125 L 275 125 L 290 125 L 305 125 L 320 125 L 320 110 L 335 110 L 350 110 L 365 110 L 380 110 L 380 125 L 365 125 L 365 140 L 380 140 L 395 140 L 395 125 L 395 110 L 410 110 L 425 110 L 425 95 L 425 80 L 425 65 L 440 65 L 440 50 L 440 35 L 455 35 L 470 35 L 485 35 L 485 50 L 500 50 L 500 35 L 500 20 L 515 20 L 530 20 L 545 20 L 560 20 L 575 20 L 590 20 L 605 20 L 620 20 L 635 20 L 650 20 L 665 20 L 680 20 L 680 35 L 695 35 L 695 50 L 680 50 L 680 65 L 680 80 L 680 95 L 680 110 L 680 125 L 680 140 L 695 140 L 710 140 L 725 140 L 740 140 L 755 140 L 770 140 L 785 140 L 785 125 L 800 125 L 815 125 L 830 125 L 845 125 L 860 125 L 875 125 L 890 125 L 905 125 L 920 125 L 935 125 L 950 125"/></defs>
   <rect x="0.5" y="0.5" width="830" height="170" rx="6" fill="#0d1117" stroke="#30363d"/>
   <g>
     <rect class="c0" x="20" y="35" width="11" height="11" rx="2"/>
@@ -378,13 +378,14 @@
     <rect class="c1" x="800" y="65" width="11" height="11" rx="2"/>
     <rect class="c0" x="800" y="80" width="11" height="11" rx="2"/>
     <rect class="c0" x="800" y="95" width="11" height="11" rx="2"/>
-    <rect class="c0" x="800" y="110" width="11" height="11" rx="2"/>
+    <rect class="c1" x="800" y="110" width="11" height="11" rx="2"/>
+    <rect class="c0" x="800" y="125" width="11" height="11" rx="2"/>
   </g>
-  <rect width="11" height="11" rx="3" fill="#472680"><animateMotion dur="12.54s" begin="-0.11s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
-  <rect width="11" height="11" rx="3" fill="#5a32a3"><animateMotion dur="12.54s" begin="-0.22s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
-  <rect width="11" height="11" rx="3" fill="#6e40c9"><animateMotion dur="12.54s" begin="-0.33s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
-  <rect width="11" height="11" rx="3" fill="#8957e5"><animateMotion dur="12.54s" begin="-0.44s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
-  <rect width="11" height="11" rx="3" fill="#a371f7"><animateMotion dur="12.54s" begin="-0.55s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
-  <rect width="11" height="11" rx="3" fill="#bc8cff"><animateMotion dur="12.54s" begin="-0.66s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
-  <rect width="11" height="11" rx="3" fill="#d2a8ff"><animateMotion dur="12.54s" begin="-0.77s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
+  <rect width="11" height="11" rx="3" fill="#472680"><animateMotion dur="12.65s" begin="-0.11s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
+  <rect width="11" height="11" rx="3" fill="#5a32a3"><animateMotion dur="12.65s" begin="-0.22s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
+  <rect width="11" height="11" rx="3" fill="#6e40c9"><animateMotion dur="12.65s" begin="-0.33s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
+  <rect width="11" height="11" rx="3" fill="#8957e5"><animateMotion dur="12.65s" begin="-0.44s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
+  <rect width="11" height="11" rx="3" fill="#a371f7"><animateMotion dur="12.65s" begin="-0.55s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
+  <rect width="11" height="11" rx="3" fill="#bc8cff"><animateMotion dur="12.65s" begin="-0.66s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
+  <rect width="11" height="11" rx="3" fill="#d2a8ff"><animateMotion dur="12.65s" begin="-0.77s" repeatCount="indefinite" calcMode="paced"><mpath xlink:href="#snake-path"/></animateMotion></rect>
 </svg>
